@@ -8,5 +8,5 @@
 # (like "CRB01").  It must be a single word, and is
 # capitalized by convention.
 
-BUILD_ID=ANDROIDX
+BUILD_ID=AXP0.261230.002
 
